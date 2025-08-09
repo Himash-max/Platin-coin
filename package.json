@@ -1,0 +1,12 @@
+{
+  "name": "platin-ptc",
+  "version": "0.1.0",
+  "description": "Platin Coin (PTC) — initial blockchain skeleton",
+  "main": "blockchain.js",
+  "scripts": {
+    "start": "node blockchain.js"
+  },
+  "dependencies": {
+    "crypto-js": "^4.1.1"
+  }
+}
